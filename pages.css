@@ -26,3 +26,12 @@ body.immersive-page::after{content:"";position:fixed;inset:0;z-index:-1;backgrou
 .flavor-bottle{float:right;width:82px;margin:0 0 12px 16px;border:1px solid #d6ae7955;border-radius:5px;overflow:hidden;background:#130b06;text-decoration:none;color:#e3bf92}
 .flavor-bottle img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:contain}.flavor-bottle span{display:block;text-align:center;font-size:9px;padding:6px 2px;letter-spacing:.4px}.flavor-bottle:hover,.flavor-bottle:focus-visible{outline:2px solid #d6ae79;outline-offset:3px}.flavor-card:after{content:"";display:block;clear:both}
 .bottle-viewer{border:1px solid #bd9165;border-radius:8px;background:#140e0a;color:#eee4d9;padding:20px;max-width:min(94vw,660px);max-height:94vh;overflow:auto;text-align:center}.bottle-viewer::backdrop{background:rgba(0,0,0,.88)}.bottle-viewer img{display:block;max-width:100%;height:auto;max-height:72vh;margin:auto;object-fit:contain}.bottle-viewer h2{font-size:20px;margin:12px 0 16px}.bottle-viewer p{font-size:11px;margin:14px 0 0}.bottle-viewer-close{display:block;margin-left:auto;border:1px solid #bd9165;background:#21150e;color:#eee4d9;padding:8px 14px;cursor:pointer}.bottle-viewer-close:focus-visible{outline:2px solid #e3bf92}
+
+/* Existing culinary artwork gives collection and story cards a shared finish. */
+.flavor .cards>.card{background-image:linear-gradient(0deg,#100804f5 0%,#100804d9 50%,#10080480 100%),var(--card-art,url("assets/flavor-hero.webp"));background-size:cover;background-position:var(--card-position,65% center);border-color:#d6ae7955}
+.flavor .cards>.card:nth-child(3n+2){--card-art:url("assets/flavor-food.webp");--card-position:55% center}
+.flavor .cards>.card:nth-child(3n){--card-art:url("assets/flavor-hero.webp");--card-position:90% center}
+.flavor .collection-cards>.card{min-height:270px}
+.flavor .cards>.card p{color:#eee4d9}.flavor .cards>.card .badge{background:#160d08e6;color:#f0d6b4}
+.flavor .flavor-card .flavor-number{color:#e3bf92}
+@media(max-width:600px){.flavor .collection-cards>.card{min-height:240px}}
